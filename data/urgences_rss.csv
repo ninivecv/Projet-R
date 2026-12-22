@@ -100,6 +100,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Bas-Saint-Laurent,RSS01,03h18,3.3
 2026-12-18,Bas-Saint-Laurent,RSS01,03h16,3.2666666666666666
 2026-12-19,Bas-Saint-Laurent,RSS01,03h18,3.3
+2026-12-20,Bas-Saint-Laurent,RSS01,03h19,3.3166666666666664
 2026-09-10,Saguenay-Lac-Saint-Jean,RSS02,4h35,4.583333333333333
 2026-09-11,Saguenay-Lac-Saint-Jean,RSS02,4h07,4.116666666666666
 2026-09-12,Saguenay-Lac-Saint-Jean,RSS02,4h50,4.833333333333333
@@ -200,6 +201,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Saguenay-Lac-Saint-Jean,RSS02,03h58,3.966666666666667
 2026-12-18,Saguenay-Lac-Saint-Jean,RSS02,04h03,4.05
 2026-12-19,Saguenay-Lac-Saint-Jean,RSS02,03h58,3.966666666666667
+2026-12-20,Saguenay-Lac-Saint-Jean,RSS02,04h13,4.216666666666667
 2026-09-10,Capitale-Nationale,RSS03,4h08,4.133333333333334
 2026-09-11,Capitale-Nationale,RSS03,4h03,4.05
 2026-09-12,Capitale-Nationale,RSS03,4h15,4.25
@@ -301,6 +303,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Capitale-Nationale,RSS03,04h01,4.016666666666667
 2026-12-18,Capitale-Nationale,RSS03,03h47,3.783333333333333
 2026-12-19,Capitale-Nationale,RSS03,03h28,3.466666666666667
+2026-12-20,Capitale-Nationale,RSS03,04h08,4.133333333333334
 2026-09-10,Mauricie et Centre-du-Québec,RSS04,NA,NA
 2026-09-11,Mauricie et Centre-du-Québec,RSS04,NA,NA
 2026-09-12,Mauricie et Centre-du-Québec,RSS04,NA,NA
@@ -490,6 +493,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Estrie,RSS05,06h42,6.7
 2026-12-18,Estrie,RSS05,05h37,5.616666666666667
 2026-12-19,Estrie,RSS05,05h48,5.8
+2026-12-20,Estrie,RSS05,06h23,6.383333333333334
 2026-09-10,Montréal,RSS06,6h08,6.133333333333334
 2026-09-11,Montréal,RSS06,5h59,5.983333333333333
 2026-09-12,Montréal,RSS06,5h41,5.683333333333334
@@ -590,6 +594,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Montréal,RSS06,05h52,5.866666666666667
 2026-12-18,Montréal,RSS06,05h42,5.7
 2026-12-19,Montréal,RSS06,05h51,5.85
+2026-12-20,Montréal,RSS06,05h56,5.933333333333334
 2026-09-10,Outaouais,RSS07,5h26,5.433333333333334
 2026-09-11,Outaouais,RSS07,4h57,4.95
 2026-09-12,Outaouais,RSS07,6h14,6.233333333333333
@@ -690,6 +695,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Outaouais,RSS07,05h57,5.95
 2026-12-18,Outaouais,RSS07,06h13,6.216666666666667
 2026-12-19,Outaouais,RSS07,05h53,5.883333333333333
+2026-12-20,Outaouais,RSS07,05h31,5.516666666666667
 2026-09-10,Abitibi-Témiscamingue,RSS08,5h02,5.033333333333333
 2026-09-11,Abitibi-Témiscamingue,RSS08,6h04,6.066666666666666
 2026-09-12,Abitibi-Témiscamingue,RSS08,4h41,4.683333333333334
@@ -791,6 +797,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Abitibi-Témiscamingue,RSS08,04h35,4.583333333333333
 2026-12-18,Abitibi-Témiscamingue,RSS08,05h07,5.116666666666666
 2026-12-19,Abitibi-Témiscamingue,RSS08,05h06,5.1
+2026-12-20,Abitibi-Témiscamingue,RSS08,04h28,4.466666666666667
 2026-09-10,Côte-Nord,RSS09,4h25,4.416666666666667
 2026-09-11,Côte-Nord,RSS09,3h39,3.65
 2026-09-12,Côte-Nord,RSS09,4h41,4.683333333333334
@@ -892,6 +899,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Côte-Nord,RSS09,06h08,6.133333333333334
 2026-12-18,Côte-Nord,RSS09,05h12,5.2
 2026-12-19,Côte-Nord,RSS09,04h36,4.6
+2026-12-20,Côte-Nord,RSS09,05h25,5.416666666666667
 2026-09-10,Nord-du-Québec,RSS10,2h19,2.3166666666666664
 2026-09-11,Nord-du-Québec,RSS10,2h19,2.3166666666666664
 2026-09-12,Nord-du-Québec,RSS10,2h20,2.3333333333333335
@@ -992,6 +1000,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Nord-du-Québec,RSS10,02h08,2.1333333333333333
 2026-12-18,Nord-du-Québec,RSS10,02h04,2.066666666666667
 2026-12-19,Nord-du-Québec,RSS10,02h14,2.2333333333333334
+2026-12-20,Nord-du-Québec,RSS10,02h45,2.75
 2026-09-10,Gaspésie-Îles-de-la-Madeleine,RSS11,3h27,3.45
 2026-09-11,Gaspésie-Îles-de-la-Madeleine,RSS11,3h20,3.3333333333333335
 2026-09-12,Gaspésie-Îles-de-la-Madeleine,RSS11,4h11,4.183333333333334
@@ -1093,6 +1102,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Gaspésie-Îles-de-la-Madeleine,RSS11,03h35,3.5833333333333335
 2026-12-18,Gaspésie-Îles-de-la-Madeleine,RSS11,04h00,4
 2026-12-19,Gaspésie-Îles-de-la-Madeleine,RSS11,04h39,4.65
+2026-12-20,Gaspésie-Îles-de-la-Madeleine,RSS11,03h54,3.9
 2026-09-10,Chaudière-Appalaches,RSS12,3h42,3.7
 2026-09-11,Chaudière-Appalaches,RSS12,4h07,4.116666666666666
 2026-09-12,Chaudière-Appalaches,RSS12,4h23,4.383333333333334
@@ -1194,6 +1204,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Chaudière-Appalaches,RSS12,04h26,4.433333333333334
 2026-12-18,Chaudière-Appalaches,RSS12,03h43,3.716666666666667
 2026-12-19,Chaudière-Appalaches,RSS12,03h50,3.8333333333333335
+2026-12-20,Chaudière-Appalaches,RSS12,03h49,3.8166666666666664
 2026-09-10,Laval,RSS13,6h12,6.2
 2026-09-11,Laval,RSS13,5h54,5.9
 2026-09-12,Laval,RSS13,5h31,5.516666666666667
@@ -1294,6 +1305,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Laval,RSS13,06h25,6.416666666666667
 2026-12-18,Laval,RSS13,06h37,6.616666666666667
 2026-12-19,Laval,RSS13,05h56,5.933333333333334
+2026-12-20,Laval,RSS13,07h36,7.6
 2026-09-10,Lanaudière,RSS14,5h47,5.783333333333333
 2026-09-11,Lanaudière,RSS14,6h05,6.083333333333333
 2026-09-12,Lanaudière,RSS14,6h15,6.25
@@ -1394,6 +1406,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Lanaudière,RSS14,06h22,6.366666666666666
 2026-12-18,Lanaudière,RSS14,06h02,6.033333333333333
 2026-12-19,Lanaudière,RSS14,05h43,5.716666666666667
+2026-12-20,Lanaudière,RSS14,06h49,6.816666666666666
 2026-09-10,Laurentides,RSS15,6h15,6.25
 2026-09-11,Laurentides,RSS15,7h00,7
 2026-09-12,Laurentides,RSS15,6h17,6.283333333333333
@@ -1494,6 +1507,7 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Laurentides,RSS15,05h44,5.733333333333333
 2026-12-18,Laurentides,RSS15,06h05,6.083333333333333
 2026-12-19,Laurentides,RSS15,05h16,5.266666666666667
+2026-12-20,Laurentides,RSS15,06h09,6.15
 2026-09-10,Montérégie,RSS16,6h40,6.666666666666667
 2026-09-11,Montérégie,RSS16,6h27,6.45
 2026-09-12,Montérégie,RSS16,6h06,6.1
@@ -1594,3 +1608,4 @@ date,region,rss,temps_attente,temps_attente_heures
 2026-12-17,Montérégie,RSS16,05h47,5.783333333333333
 2026-12-18,Montérégie,RSS16,05h01,5.016666666666667
 2026-12-19,Montérégie,RSS16,05h36,5.6
+2026-12-20,Montérégie,RSS16,06h55,6.916666666666667
